@@ -10,7 +10,11 @@ Always include a README.md file with your project. The filename should be all ca
 
 For reference about the order and content of sections visit [www.makeareadme.com/](https://www.makeareadme.com/)
 
+
+[![standard-readme compliant](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
+
 or start with a [example template](https://gist.github.com/charrismatic/aabf5ea8ab215f40308dc4dde95d7472)
+
 
 __2. Repo Naming convention__
 
